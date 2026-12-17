@@ -1,0 +1,19 @@
+---
+title: "About"
+---
+
+## Course & Program
+
+- **Program:** Master of Computer Science (MCS), Vietnamese-German University (VGU)
+- **Course:** Computer Vision
+- **Author:** Jun (`21026009-jun-vgu`)
+
+## Repository Structure
+
+- **Personal Work** (`/personal/`): Individual assignments, lab implementations, mathematical derivations, and experiments.
+- **Group Work** (`/group/`): Collaborative project milestones, architecture writeups, ablation studies, and final demos.
+
+## Technical Stack
+
+- **Publishing:** [Quarto](https://quarto.org/) static site hosted on GitHub Pages via GitHub Actions.
+- **Authoring:** Quarto Markdown (`.qmd`) and Jupyter Notebooks (`.ipynb`) with KaTeX math rendering and Lightbox image zoom.

@@ -1,0 +1,8 @@
+# Shared defaults for all Personal Work entries
+author: "Jun (21026009-jun-vgu)"
+title-block-banner: true
+freeze: auto
+format:
+  html:
+    code-fold: false
+    number-sections: true

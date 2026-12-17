@@ -1,0 +1,51 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "personal/**/*.qmd"
+    - "personal/**/*.ipynb"
+    - "group/**/*.qmd"
+    - "group/**/*.ipynb"
+
+website:
+  title: "Computer Vision — VGU MCS"
+  description: "Personal assignments and group projects for the Computer Vision course (Master of Computer Science, VGU)."
+  site-url: "https://21026009-jun-vgu.github.io"
+  repo-url: "https://github.com/21026009-jun-vgu/21026009-jun-vgu.github.io"
+  repo-actions: [source, issue]
+  page-navigation: true
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Personal Work"
+        href: personal/index.qmd
+      - text: "Group Work"
+        href: group/index.qmd
+      - text: "About"
+        href: about.qmd
+    right:
+      - icon: github
+        href: https://github.com/21026009-jun-vgu/21026009-jun-vgu.github.io
+        aria-label: GitHub Repository
+  page-footer:
+    left: "VGU Master of Computer Science — Computer Vision"
+    right: "Built with [Quarto](https://quarto.org/) and GitHub Pages"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    code-copy: true
+    code-overflow: wrap
+    html-math-method: katex
+    lightbox: true
+
+execute:
+  freeze: auto

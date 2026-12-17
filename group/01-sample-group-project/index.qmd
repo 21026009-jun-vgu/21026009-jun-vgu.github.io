@@ -1,0 +1,42 @@
+---
+title: "Sample Group Project: Milestone & Report Template"
+description: "Starter template for group Computer Vision projects with team metadata, pipeline overview, and evaluation tables."
+author:
+  - name: "Jun (21026009)"
+    affiliation: "VGU MCS"
+  - name: "Teammate Name"
+    affiliation: "VGU MCS"
+date: "2026-12-17"
+categories: [template, group-project]
+---
+
+::: {.callout-tip}
+Replace this template with your actual group milestone or final project report, or add a sibling folder such as `group/02-object-detection-project/index.qmd`.
+:::
+
+## Problem Statement
+
+Briefly describe the Computer Vision task, input/output modalities, dataset, and target metrics.
+
+## Method Overview
+
+Outline the pipeline stages:
+
+1. **Preprocessing & Augmentation:** Resolution, normalization, and geometric/photometric augmentations.
+2. **Model / Algorithm:** Backbone architecture or classical geometric estimation formulation.
+3. **Training & Loss Function:** Objective formulation, optimizer, learning rate schedule.
+
+## Quantitative Results
+
+| Model / Variant | Precision | Recall | mAP@0.5 | Inference (ms) |
+| :--- | :---: | :---: | :---: | :---: |
+| Baseline | 0.78 | 0.74 | 0.76 | 12.4 |
+| Proposed (Ablation A) | 0.83 | 0.80 | 0.82 | 14.1 |
+| Proposed (Full) | **0.87** | **0.85** | **0.86** | 15.8 |
+
+## Team Contributions
+
+| Member | Responsibilities |
+| :--- | :--- |
+| Jun | Pipeline setup, baseline training, evaluation scripts |
+| Teammate | Dataset curation, model architecture, qualitative visualization |

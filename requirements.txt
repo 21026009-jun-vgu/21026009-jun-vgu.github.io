@@ -1,0 +1,16 @@
+# Core Jupyter & Quarto Python execution dependencies
+jupyter>=1.0.0
+ipykernel>=6.29.0
+jupyterlab>=4.0.0
+pyyaml>=6.0
+
+# Core scientific / image plotting dependencies for Computer Vision reports
+numpy>=2.0.0
+matplotlib>=3.9.0
+pillow>=10.0.0
+
+# Optional Computer Vision libraries (uncomment if running CV pipelines locally in this venv)
+# opencv-python-headless>=4.10.0
+# scikit-image>=0.24.0
+# torch
+# torchvision

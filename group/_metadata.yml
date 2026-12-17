@@ -1,0 +1,7 @@
+# Shared defaults for all Group Work entries
+title-block-banner: true
+freeze: auto
+format:
+  html:
+    code-fold: true
+    number-sections: true

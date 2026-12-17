@@ -1,0 +1,16 @@
+---
+title: "Personal Work"
+subtitle: "Individual Computer Vision labs, assignments, and experiments"
+page-layout: full
+listing:
+  contents:
+    - "*/*.qmd"
+    - "*/*.ipynb"
+    - "*.ipynb"
+  sort: "date desc"
+  type: grid
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  fields: [date, title, description, categories, reading-time]
+---

@@ -1,0 +1,23 @@
+/* Custom styling for Computer Vision reports and project cards */
+
+.quarto-figure img,
+figure img {
+  border-radius: 6px;
+  border: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+.quarto-grid-item {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.quarto-grid-item:hover {
+  transform: translateY(-2px);
+}
+
+.hero-note {
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--bs-primary);
+  background-color: rgba(var(--bs-primary-rgb), 0.06);
+  border-radius: 0 6px 6px 0;
+  margin-bottom: 1.5rem;
+}

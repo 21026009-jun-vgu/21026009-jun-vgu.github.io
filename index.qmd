@@ -1,0 +1,44 @@
+---
+title: "Computer Vision Portfolio"
+subtitle: "Master of Computer Science — Vietnamese-German University (VGU)"
+page-layout: full
+listing:
+  - id: recent-personal
+    contents:
+      - "personal/*/*.qmd"
+      - "personal/*/*.ipynb"
+      - "personal/*.ipynb"
+    sort: "date desc"
+    type: grid
+    max-items: 3
+    categories: false
+    fields: [date, title, description, categories]
+  - id: recent-group
+    contents:
+      - "group/*/*.qmd"
+      - "group/*/*.ipynb"
+      - "group/*.ipynb"
+    sort: "date desc"
+    type: grid
+    max-items: 3
+    categories: false
+    fields: [date, title, description, categories]
+---
+
+::: {.hero-note}
+This site hosts **personal coursework** and **group research projects** for the **Computer Vision** module in the Master of Computer Science (MCS) program. Posts support executable Jupyter notebooks (`.ipynb`), Quarto Markdown (`.qmd`), LaTeX equations, and interactive zoomed figures.
+:::
+
+## Recent Personal Work
+
+::: {#recent-personal}
+:::
+
+[Browse all Personal Work →](personal/index.qmd)
+
+## Recent Group Work
+
+::: {#recent-group}
+:::
+
+[Browse all Group Work →](group/index.qmd)
